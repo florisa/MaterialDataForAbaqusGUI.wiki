@@ -19,4 +19,7 @@
   * [Calculate](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/ButtonsSection)
   * [Plot Results](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/ButtonsSection)
 
+***
+
+# **GUI Preview**
 ![](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/main.jpg)
