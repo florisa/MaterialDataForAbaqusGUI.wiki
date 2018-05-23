@@ -1,7 +1,6 @@
-# MaterialDataForAbaqusGUI Documentation
-**Graphical Interface Components**
-***
-**[Panels](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/Panels)**
+# **Graphical Interface Components**
+
+**PANELS**
 
 ***
 
@@ -12,7 +11,7 @@
 
 ***
 
-**[Buttons](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/Home/)**
+**BUTTONS**
 
 ***
 
