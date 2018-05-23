@@ -1,15 +1,14 @@
 # MaterialDataForAbaqusGUI Documentation
-
+**Graphical Interface Components**
 ***
-* **Graphical Interface Components**
-    - [Panels](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/Panels)
-      - Material Settings
-      - Epsilon Dot (Strain Rate)
-      - Epsilon
-      - Temperature
-    - Buttons
-      - Save File
-      - Calculate
-      - Plot Results
+* [Panels](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/Panels)
+  * Material Settings
+  * Epsilon Dot (Strain Rate)
+  * Epsilon
+  * Temperature
+* Buttons
+  * Save File
+  * Calculate
+  * Plot Results
 
 
