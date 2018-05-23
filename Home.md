@@ -2,7 +2,7 @@
 
 ***
 * **Graphical Interface Components**
-    - Panels
+    - [Panels](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/Panels)
       - Material Settings
       - Epsilon Dot (Strain Rate)
       - Epsilon
