@@ -1,0 +1,1 @@
+# Epsilon Dot (Strain Rate)
