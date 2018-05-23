@@ -5,9 +5,9 @@
 ***
 
   * [Material Settings](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/MaterialSettings)
-  * [Epsilon Dot (Strain Rate)](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/MaterialSettings)
-  * [Epsilon](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/MaterialSettings)
-  * [Temperature](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/MaterialSettings)
+  * [Epsilon Dot (Strain Rate)](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/EpsilonDot)
+  * [Epsilon](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/Epsilon)
+  * [Temperature](https://github.com/florisa/MaterialDataForAbaqusGUI/wiki/Temperature)
 
 ***
 
